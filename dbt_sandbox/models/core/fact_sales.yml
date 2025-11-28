@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: fact_sales
+    description: "Tabla de hechos de ventas"
+    columns: 
+      - name: customer_id
+        description: "ID del cliente"
+        tests:
+          - not_null
+      - name: invoice_no
+        description: "Numero de factura"
+        tests: 
+          - not_null
+          - unique
+      - name: invoice_total
+        description: "Total de la factura"
+        tests: 
+          - not_null
+      - name: invoice_date
+        description: "Fecha de la factura"
+        tests:
+          - not_null

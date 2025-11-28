@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: dim_customer
+    description: "Dimensión de clientes únicos"
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+      - name: country
+        tests:
+          - not_null

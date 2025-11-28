@@ -1,0 +1,80 @@
+[0m17:35:35.558262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x791b1706fb00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x791b190373e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x791b16ebf740>]}
+
+
+============================== 17:35:35.563320 | 1e94f73a-d3bc-424d-a94c-32e3be4fd86a ==============================
+[0m17:35:35.563320 [info ] [MainThread]: Running with dbt=1.11.0-rc1
+[0m17:35:35.563938 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'log_path': 'logs', 'indirect_selection': 'eager', 'debug': 'False', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'version_check': 'True', 'static_parser': 'True', 'introspect': 'True', 'use_colors': 'True', 'log_format': 'default', 'printer_width': '80', 'warn_error': 'None', 'cache_selected_only': 'False', 'empty': 'None', 'invocation_command': 'dbt init', 'log_cache_events': 'False', 'quiet': 'False', 'profiles_dir': '/home/rchicche/.dbt', 'write_json': 'True'}
+[0m17:35:48.702286 [debug] [MainThread]: Starter project path: /home/rchicche/dbt_sandbox/dbt_venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m17:35:48.713553 [info ] [MainThread]: 
+Your new dbt project "dbt_sandbox" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:35:48.714415 [info ] [MainThread]: Setting up your profile.
+[0m17:35:57.444981 [debug] [MainThread]: Redshift adapter: Setting redshift_connector to ERROR
+[0m17:35:57.445515 [debug] [MainThread]: Redshift adapter: Setting redshift_connector.core to ERROR
+[0m17:37:39.519010 [info ] [MainThread]: Profile dbt_sandbox written to /home/rchicche/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m17:37:39.525160 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 133.96846, "process_in_blocks": "0", "process_kernel_time": 0.39363, "process_mem_max_rss": "112724", "process_out_blocks": "96", "process_user_time": 1.518821}
+[0m17:37:39.527216 [debug] [MainThread]: Command `dbt init` succeeded at 17:37:39.526783 after 133.97 seconds
+[0m17:37:39.528525 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x791b17f50380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x791b15f1f0e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x791b1613a0c0>]}
+[0m17:37:39.529655 [debug] [MainThread]: Flushing usage events
+[0m17:37:40.394606 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:56:24.450710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x753cd5a4bda0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x753cd553ef30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x753cd50d89e0>]}
+
+
+============================== 12:56:24.454642 | 26970b4f-f0df-4b74-af86-967db0d7bd70 ==============================
+[0m12:56:24.454642 [info ] [MainThread]: Running with dbt=1.11.0-rc1
+[0m12:56:24.455072 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'cache_selected_only': 'False', 'log_path': 'logs', 'use_colors': 'True', 'debug': 'False', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'warn_error': 'None', 'write_json': 'True', 'partial_parse': 'True', 'log_format': 'default', 'empty': 'None', 'introspect': 'True', 'invocation_command': 'dbt run-operation test_connection', 'target_path': 'None', 'indirect_selection': 'eager', 'version_check': 'True', 'static_parser': 'True', 'no_print': 'None', 'log_cache_events': 'False', 'profiles_dir': '/home/rchicche/.dbt'}
+[0m12:56:24.455398 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/rchicche/dbt_sandbox/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:56:24.456150 [debug] [MainThread]: Resource report: {"command_name": "run-operation", "command_success": false, "command_wall_clock_time": 0.058733698, "process_in_blocks": "48304", "process_kernel_time": 0.224728, "process_mem_max_rss": "98844", "process_out_blocks": "16", "process_user_time": 1.228759}
+[0m12:56:24.456486 [debug] [MainThread]: Command `dbt run-operation` failed at 12:56:24.456414 after 0.06 seconds
+[0m12:56:24.456761 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x753cd54ccb00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x753cd50d89e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x753cd8fb3260>]}
+[0m12:56:24.457002 [debug] [MainThread]: Flushing usage events
+[0m12:56:25.523342 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:35:59.190212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9cdeaa4290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9cdf372660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9cdef94500>]}
+
+
+============================== 15:35:59.195345 | b0891c13-cc8d-4f37-b482-c4fdad066ad6 ==============================
+[0m15:35:59.195345 [info ] [MainThread]: Running with dbt=1.11.0-rc1
+[0m15:35:59.195785 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'quiet': 'False', 'empty': 'None', 'version_check': 'True', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'cache_selected_only': 'False', 'partial_parse': 'True', 'log_format': 'default', 'fail_fast': 'False', 'log_path': 'logs', 'use_colors': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'write_json': 'True', 'warn_error': 'None', 'introspect': 'True', 'printer_width': '80', 'debug': 'False', 'profiles_dir': '/home/rchicche/.dbt'}
+[0m15:36:06.035466 [debug] [MainThread]: Starter project path: /home/rchicche/dbt_sandbox/dbt_venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m15:36:06.053322 [info ] [MainThread]: 
+Your new dbt project "no_test" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:36:06.053903 [info ] [MainThread]: Setting up your profile.
+[0m15:36:08.732822 [debug] [MainThread]: Redshift adapter: Setting redshift_connector to ERROR
+[0m15:36:08.733282 [debug] [MainThread]: Redshift adapter: Setting redshift_connector.core to ERROR
+[0m15:40:16.398774 [info ] [MainThread]: Profile no_test written to /home/rchicche/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:40:16.402542 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 270.06784, "process_in_blocks": "86864", "process_kernel_time": 0.279557, "process_mem_max_rss": "112084", "process_out_blocks": "96", "process_user_time": 1.141855}
+[0m15:40:16.403096 [debug] [MainThread]: Command `dbt init` succeeded at 15:40:16.402990 after 270.07 seconds
+[0m15:40:16.403508 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9ce2db32f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9cded87170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9cde54bc80>]}
+[0m15:40:16.403976 [debug] [MainThread]: Flushing usage events
+[0m15:40:16.935065 [debug] [MainThread]: An error was encountered while trying to flush usage events

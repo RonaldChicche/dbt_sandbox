@@ -1,0 +1,26 @@
+version: 2
+
+sources:
+  - name: raw
+    database: dev
+    schema: public
+    tables: 
+      - name: raw_online_retail
+        description: "Online retail data"
+        columns:
+          - name: invoice_no
+            description: "Invoice number"
+          - name: stock_code
+            description: "Stock code"
+          - name: description
+            description: "Description"
+          - name: quantity
+            description: "Quantity"
+          - name: unit_price
+            description: "Unit price"
+          - name: total_amount
+            description: "Total amount"
+          - name: invoice_date
+            description: "Invoice date"
+          - name: customer_id
+            description: "Customer ID"

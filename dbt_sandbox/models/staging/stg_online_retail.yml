@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_online_retail
+    description: "Modelo staging base de online retail II"
+    columns: 
+      - name: invoice_no
+        description: "Numero invoice"
+        tests: 
+          - not_null
+      - name: stock_code
+        description: "Codigo de stock"
+        tests:
+          - not_null
+      - name: description
+        description: "Descripcion del item" 
+      - name: quantity
+        description: "Cantidad de stock"
+      - name: unit_price
+        description: "Precio por unidad"
+      - name: total_amount
+        description: "Precio total"
+        tests:
+          - not_null
+      - name: invoice_date
+        description: "Fecha de pedido"
+      - name: customer_id
+        description: "Id del cliente"
+      - name: country
+        description: "Pais" 
+      - name: invoice_date_only
+        description: "Fecha extraido de invoice date"
+        tests:
+          - not_null
+      - name: invoice_hour
+        description: "Hora extraida de invoice date"
+      - name: valid_quantity
+        description: "Cantidad positiva y valida"

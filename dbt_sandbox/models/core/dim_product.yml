@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: dim_product
+    description: "Dimensión de productos únicos"
+    columns:
+      - name: stock_code
+        tests:
+          - unique
+          - not_null
+      - name: product_name
+        tests:
+          - not_null
